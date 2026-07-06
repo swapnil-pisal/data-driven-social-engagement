@@ -1,0 +1,23 @@
+# Data Processing
+pandas
+numpy
+pyyaml
+
+# Web Ingestion
+beautifulsoup4
+selenium
+requests
+
+# Database Core
+mysql-connector-python
+
+# Natural Language Processing
+spacy
+nltk
+textblob
+
+# Statistical Modeling & Dashboards
+scikit-learn
+streamlit
+matplotlib
+seaborn

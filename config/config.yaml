@@ -1,0 +1,8 @@
+database:
+  host: "localhost"
+  user: "root"          
+  password: "Swapnil@2004"  
+  database: "social_engagement_db"
+
+api:
+  youtube_key: "AIzaSyAUcAVInBH-zKlaTBv_QAR3l1HYEIVeDpU"
